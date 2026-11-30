@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T19:20:56Z",
-  "total_products": 57347,
+  "generated_at": "2026-11-30T20:23:06Z",
+  "total_products": 57372,
   "categories": {
     "10000": {
       "count": 19,
@@ -123,7 +123,7 @@
       "index": "master-db/index/flex-atx.json"
     },
     "gpu": {
-      "count": 1548,
+      "count": 1547,
       "shards": 256,
       "index": "master-db/index/gpu.json"
     },
@@ -203,7 +203,7 @@
       "index": "master-db/index/monitor.json"
     },
     "motherboard": {
-      "count": 1730,
+      "count": 1731,
       "shards": 255,
       "index": "master-db/index/motherboard.json"
     },
@@ -213,7 +213,7 @@
       "index": "master-db/index/mouse.json"
     },
     "other": {
-      "count": 33506,
+      "count": 33523,
       "shards": 256,
       "index": "master-db/index/other.json"
     },
@@ -223,7 +223,7 @@
       "index": "master-db/index/portable.json"
     },
     "psu": {
-      "count": 2409,
+      "count": 2417,
       "shards": 256,
       "index": "master-db/index/psu.json"
     },
@@ -270,7 +270,7 @@
       "name": "BuildCores OpenDB",
       "license": "ODC-By 1.0",
       "url": "https://github.com/buildcores/buildcores-open-db",
-      "records_imported": 48834
+      "records_imported": 48843
     }
   ],
   "schema_version": 1
