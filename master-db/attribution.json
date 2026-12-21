@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:51:20Z",
+  "generated_at": "2026-12-21T16:58:42Z",
   "sources": [
     {
       "name": "docyx/pc-part-dataset",
@@ -12,7 +12,7 @@
       "name": "BuildCores OpenDB",
       "license": "ODC-By 1.0",
       "url": "https://github.com/buildcores/buildcores-open-db",
-      "records_imported": 49033
+      "records_imported": 49059
     }
   ],
   "notice": "PCDeal Master Database contains merged/normalized records. Source attribution and license notices must be preserved."
