@@ -10,7 +10,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:25Z"
+    "observed_at": "2026-12-22T16:09:45Z"
   },
   {
     "name": "Exclusions apply",
@@ -23,7 +23,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:26Z"
+    "observed_at": "2026-12-22T16:09:47Z"
   },
   {
     "name": "Exclusions apply",
@@ -36,7 +36,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:29Z"
+    "observed_at": "2026-12-22T16:09:49Z"
   },
   {
     "name": "Exclusions apply",
@@ -49,7 +49,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:31Z"
+    "observed_at": "2026-12-22T16:09:51Z"
   },
   {
     "name": "Exclusions apply",
@@ -62,7 +62,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:33Z"
+    "observed_at": "2026-12-22T16:09:53Z"
   },
   {
     "name": "Exclusions apply",
@@ -75,124 +75,33 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "Asus ROG Strix 26.5\" Gaming Monitor 2560 x 1440 QHD WOLED 240Hz 0.03ms Nvidia G-Sync Compatible AMD FreeSync Premium 2 x HDMI 2.0 1 x DisplayPort 1.4 1 x 3.5mm Earphone jack 2 x USB-A 3.2 Gen 1, XG27AQDMG $599.99",
+    "name": "Sponsored",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/25-29-gaming-monitors/258933/asus-rog-strix-26-5-2560-x-1440-qhd-woled-240hz-gaming-monitor-xg27aqdmg.html",
+    "url": "https://www.canadacomputers.com/en/smartphones/293238/motorola-moto-g-2026-smartphone-pantone-slipstream-4gb-128gb-6-7-pb9d0000ca.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "Lenovo IdeaPad Slim 3i Windows Laptop 15.3\" Intel Core 7 350 16GB 512GB Windows 11 Home, 83RR00NFCF Member Price: $899.00 $1,599.00",
+    "name": "MOTOROLA Moto G (2026) Smartphone, Pantone Slipstream, 4GB+128GB, 6.7\", 50MP Camera, 5200mAh $349.99 $449.99",
     "category": "hdd",
-    "price_cad": 899.0,
-    "regular_price_cad": 1599.0,
-    "sale_price_cad": 899.0,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/windows-laptops/295605/lenovo-ideapad-slim-3i-15-3-intel-core-7-350-16gb-512gb-windows-11-83rr00nfcf.html",
+    "url": "https://www.canadacomputers.com/en/smartphones/293238/motorola-moto-g-2026-smartphone-pantone-slipstream-4gb-128gb-6-7-pb9d0000ca.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "AMD Ryzen 7 9800X3D 8-Core/16-Thread 4nm 104MB Cache 120W ZEN 5 Processor | Socket AM5 5.2GHz boost, DDR5, PCIe 5.0, 100-100001084WOF $619.99 $689.00",
-    "category": "hdd",
-    "price_cad": 619.99,
-    "regular_price_cad": 689.0,
-    "sale_price_cad": 619.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/amd-desktop-processors/264908/amd-ryzen-7-9800x3d-8-core-4nm-am5-104mb-cache-120w-zen-5-cpu-100-100001084wof.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "GIGABYTE B850 EAGLE WIFI6E AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 3x M.2, PCIe 5.0, USB-C, WIFI6E, 1GbE LAN, EZ-Latch, 5-Year Warranty $259.99",
-    "category": "hdd",
-    "price_cad": 259.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/amd-motherboards/267132/gigabyte-b850-eagle-wifi6e-amd-am5-lga-1718-motherboard-atx-ddr5-b850-eagle-wifi6e.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "Lenovo Legion Tower 5i Gaming Desktop \u2013 Intel Core Ultra 7 265F GeForce RTX 5060Ti 32GB RAM 1TB SSD Windows 11 Home (90YA009CCF) $3,999.00",
-    "category": "hdd",
-    "price_cad": 3999.0,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-desktop-pcs/289695/lenovo-legion-t5i-ultra-7-265f-rtx-5060-ti-32gb-ram-1tb-ssd-win11h-90ya009ccf.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "DJI Osmo Pocket 3 3-Axis Stabilized 4K Handheld Camera, Black, CP.OS.00000301.01 $505.99",
-    "category": "hdd",
-    "price_cad": 505.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/action-cameras/247204/dji-osmo-pocket-3-3-axis-stabilized-4k-handheld-camera-black-cp-os-0-cpos0000030101.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "Lenovo Legion M600 Wireless Gaming Mouse - Stingray $129.99",
-    "category": "hdd",
-    "price_cad": 129.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-mice/289852/lenovo-legion-m600-wireless-gaming-mouse-stingray-gy51c96033.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "Razer Kraken V4 X - Wired PC Gaming Headset, TriForce 40mm Drivers, Retractable Cardioid Mic, 7.1 Surround Sound, Chroma RGB, for PC - console & phones via USB-C-Black(RZ04-05180100-R3U1) $79.99 $114.99",
-    "category": "hdd",
-    "price_cad": 79.99,
-    "regular_price_cad": 114.99,
-    "sale_price_cad": 79.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-headsets/264716/razer-kraken-v4-x-wired-pc-gaming-headset-nasa-packaging-rz04-05180100-r3u1.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "TCL K70 XE LTE Cellphone, Stardust Blue, 3+64GB, Octa-core 2.2GHz, 6.6\u201d 90Hz, 2+8MP Camera, 4000mAh, Unlocked $249.99 $274.99",
-    "category": "hdd",
-    "price_cad": 249.99,
-    "regular_price_cad": 274.99,
-    "sale_price_cad": 249.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/smartphones/296076/tcl-k70-xe-lte-cellphone-stardust-blue-3-64gb-6-6-t524j.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Acer Nitro XV275K P5 27\" Gaming Monitor 3840 x 2160 UHD Mini-LED IPS Dual Mode (160Hz UHD / 320 Hz FHD) 1ms FreeSync Premium 2 x HDMI 2.1, 1 x Display Port 1.4, 1 x USB-C (90W PD), UM.HX5AA.501 $399.99 $599.99",
@@ -205,72 +114,85 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/25-29-gaming-monitors/270991/acer-27-3840-x-2160-uhd-mini-led-ips-160hz-gaming-monitor-umhx5aa501.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "ASUS TUF A16 Gaming Laptop 16\" AMD Ryzen 9 8940HX GeForce RTX 5070 32GB 1TB Windows 11 Home, FA608PP-RS96-CA Member Price: $2,499.00 $3,299.00",
+    "name": "Lenovo IdeaPad Slim 3i Windows Laptop 15.3\" Intel Core 7 350 16GB 512GB Windows 11 Home, 83RR00NFCF Member Price: $899.00 $1,599.00",
     "category": "hdd",
-    "price_cad": 2499.0,
-    "regular_price_cad": 3299.0,
-    "sale_price_cad": 2499.0,
+    "price_cad": 899.0,
+    "regular_price_cad": 1599.0,
+    "sale_price_cad": 899.0,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-laptops/292419/asus-tuf-a16-16-amd-ryzen-9-8940hx-geforce-rtx-5070-32gb-1tb-win11h-fa608pp-rs96-ca.html",
+    "url": "https://www.canadacomputers.com/en/windows-laptops/295605/lenovo-ideapad-slim-3i-15-3-intel-core-7-350-16gb-512gb-windows-11-83rr00nfcf.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "Intel Core i9-14900KF Desktop Processor 24 cores (8P+16E) 36M Cache, up to 6.0 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed BX8071514900KF $449.99 $719.99",
+    "name": "AMD Ryzen 7 9800X3D 8-Core/16-Thread 4nm 104MB Cache 120W ZEN 5 Processor | Socket AM5 5.2GHz boost, DDR5, PCIe 5.0, 100-100001084WOF $619.99 $689.00",
     "category": "hdd",
-    "price_cad": 449.99,
-    "regular_price_cad": 719.99,
-    "sale_price_cad": 449.99,
+    "price_cad": 619.99,
+    "regular_price_cad": 689.0,
+    "sale_price_cad": 619.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/intel-desktop-processors/244464/intel-core-i9-14900kf-desktop-processor-24-cores-8p-16e-lga1700-bx8071514900kf.html",
+    "url": "https://www.canadacomputers.com/en/amd-desktop-processors/264908/amd-ryzen-7-9800x3d-8-core-4nm-am5-104mb-cache-120w-zen-5-cpu-100-100001084wof.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "MSI B650E GAMING WIFI AMD B650 AM5 DDR5 ATX Wi-Fi 6E Motherboard $209.99 $224.99",
+    "name": "GIGABYTE B850 EAGLE WIFI6E AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 3x M.2, PCIe 5.0, USB-C, WIFI6E, 1GbE LAN, EZ-Latch, 5-Year Warranty $259.99",
     "category": "hdd",
-    "price_cad": 209.99,
-    "regular_price_cad": 224.99,
-    "sale_price_cad": 209.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/amd-motherboards/296129/msi-b650e-gaming-wifi-amd-am5-atx-motherboard-b650e-gaming-wifi.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "ASUS NUC 15 Pro Slim Mini PC - Intel Core Ultra 7 255H 32GB RAM 1TB SSD Windows 11 Pro $1,999.00 $2,799.00",
-    "category": "hdd",
-    "price_cad": 1999.0,
-    "regular_price_cad": 2799.0,
-    "sale_price_cad": 1999.0,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/business-desktops-mini-pcs/295503/asus-nuc-15-pro-slim-intel-ultra-7-255h-32gb-ram-1tb-ssd-win11p-rnuc15crku7089cu.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "Insta360 Luna Ultra 8K Action Camera Standard Bundle, Cosmic Black (CINSABTA-LUNA01) $949.99",
-    "category": "hdd",
-    "price_cad": 949.99,
+    "price_cad": 259.99,
     "regular_price_cad": null,
     "sale_price_cad": null,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/action-cameras/290945/insta360-luna-ultra-8k-action-camera-standard-bundle-cosmic-black-cinsabta-luna01.html",
+    "url": "https://www.canadacomputers.com/en/amd-motherboards/267132/gigabyte-b850-eagle-wifi6e-amd-am5-lga-1718-motherboard-atx-ddr5-b850-eagle-wifi6e.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "SteelSeries Arctis Nova 7 Wireless Gen 2 - Multiplatform - Black (61733) $199.99 $249.99",
+    "category": "hdd",
+    "price_cad": 199.99,
+    "regular_price_cad": 249.99,
+    "sale_price_cad": 199.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-headsets/282530/steelseries-arctis-nova-7-wireless-gen-2-multiplatform-black-61733.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "DJI Osmo Pocket 3 3-Axis Stabilized 4K Handheld Camera, Black, CP.OS.00000301.01 $505.99",
+    "category": "hdd",
+    "price_cad": 505.99,
+    "regular_price_cad": null,
+    "sale_price_cad": null,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/action-cameras/247204/dji-osmo-pocket-3-3-axis-stabilized-4k-handheld-camera-black-cp-os-0-cpos0000030101.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "Lenovo Legion Tower 5i Gaming Desktop \u2013 Intel Core Ultra 7 265F GeForce RTX 5060Ti 32GB RAM 1TB SSD Windows 11 Home (90YA009CCF) $3,999.00",
+    "category": "hdd",
+    "price_cad": 3999.0,
+    "regular_price_cad": null,
+    "sale_price_cad": null,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-desktop-pcs/289695/lenovo-legion-t5i-ultra-7-265f-rtx-5060-ti-32gb-ram-1tb-ssd-win11h-90ya009ccf.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Lenovo Legion M600 Wireless Gaming Mouse - Optical - Cable/Wireless - Bluetooth/Radio Frequency - 2.40 GHz - Iron Gray, Black - USB 2.0 - 16000 dpi - Scroll Wheel - 9 Button(s) - Symmetrical $129.99",
@@ -283,20 +205,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/gaming-mice/254912/lenovo-legion-m600-gaming-mouse-black-gy50x79385.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "HyperX Cloud Jet \u2013 Dual Wireless Gaming Headset, 2.4GHz dongle, Bluetooth 5.2, PC, PS5, Mobile, USB-A \u2013 Blue, AM7A0AA $69.99 $99.99",
-    "category": "hdd",
-    "price_cad": 69.99,
-    "regular_price_cad": 99.99,
-    "sale_price_cad": 69.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-headsets/280063/hyperx-cloud-jet-wireless-gaming-headset-light-blue-am7a0aa.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Asus ROG Strix 34\" Gaming Monitor 3440 x 1440 UWQHD QD-OLED 175Hz 0.03ms AMD FreeSync Premium Pro, Nvidia G-SYNC Compatible 2 x HDMI 2.1 1 x DisplayPort 1.4 1 x USB-C 2 x USB-A 3.2 Gen1 1 x USB-A 2.0 1 x 3.5mm Earphone Jack, XG34WCDG $799.99 $1,299.99",
@@ -309,20 +218,72 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/30-45-gaming-monitors/287265/asus-rog-strix-34-3440-x-1440-uwqhd-qd-oled-175hz-gaming-monitor-xg34wcdg.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "Lenovo Legion 5a Gaming Laptop 15.3\" AMD Ryzen 7 253 GeForce RTX 5060 16GB 1TB Windows 11 Home Member Price: $1,999.00 $2,799.00",
+    "name": "ASUS TUF A16 Gaming Laptop 16\" AMD Ryzen 9 8940HX GeForce RTX 5070 32GB 1TB Windows 11 Home, FA608PP-RS96-CA Member Price: $2,499.00 $3,299.00",
     "category": "hdd",
-    "price_cad": 1999.0,
-    "regular_price_cad": 2799.0,
-    "sale_price_cad": 1999.0,
+    "price_cad": 2499.0,
+    "regular_price_cad": 3299.0,
+    "sale_price_cad": 2499.0,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-laptops/294912/lenovo-legion-5a-15-3-oled-amd-ryzen-7-253-geforce-rtx-5060-16gb-1tb-83q700b8cc.html",
+    "url": "https://www.canadacomputers.com/en/gaming-laptops/292419/asus-tuf-a16-16-amd-ryzen-9-8940hx-geforce-rtx-5070-32gb-1tb-win11h-fa608pp-rs96-ca.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "Intel Core i9-14900KF Desktop Processor 24 cores (8P+16E) 36M Cache, up to 6.0 GHz, 125W, unlocked, LGA1700 700 & 600 chipset, PCIe 5&4, DDR5&4, 14th Gen Boxed BX8071514900KF $449.99 $719.99",
+    "category": "hdd",
+    "price_cad": 449.99,
+    "regular_price_cad": 719.99,
+    "sale_price_cad": 449.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/intel-desktop-processors/244464/intel-core-i9-14900kf-desktop-processor-24-cores-8p-16e-lga1700-bx8071514900kf.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "MSI B650E GAMING WIFI AMD B650 AM5 DDR5 ATX Wi-Fi 6E Motherboard $209.99 $224.99",
+    "category": "hdd",
+    "price_cad": 209.99,
+    "regular_price_cad": 224.99,
+    "sale_price_cad": 209.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/amd-motherboards/296129/msi-b650e-gaming-wifi-amd-am5-atx-motherboard-b650e-gaming-wifi.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "ASUS TUF Gaming H1 Gen II Hatsune Miku Edition, Wired gaming headset with 40 mm ASUS Essence drivers, virtual 7.1 surround sound, TeamSpeak-certified microphone, lightweight 297-gram design, durable ear cushions, plus symbolic TUF logo lighting $79.99 $109.99",
+    "category": "hdd",
+    "price_cad": 79.99,
+    "regular_price_cad": 109.99,
+    "sale_price_cad": 79.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-headsets/273530/asus-tuf-gaming-h1-gen-ii-hatsune-miku-edition-a303-tuf-gaming-h1-gen-ii-miku.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "Insta360 Luna Ultra 8K Action Camera Standard Bundle, Cosmic Black (CINSABTA-LUNA01) $949.99",
+    "category": "hdd",
+    "price_cad": 949.99,
+    "regular_price_cad": null,
+    "sale_price_cad": null,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/action-cameras/290945/insta360-luna-ultra-8k-action-camera-standard-bundle-cosmic-black-cinsabta-luna01.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "ASUS NUC 15 Pro Slim Mini PC - Intel Core 7 240H 16GB RAM 512GB SSD Windows 11 Pro $1,499.00 $2,099.00",
@@ -335,85 +296,33 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/business-desktops-mini-pcs/279048/asus-nuc-15-pro-slim-intel-core-7-240h-16gb-ram-512gb-ssd-win11p-rnuc15crkc7063c1.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "Insta360 Ace Pro 2 Action Camera Single Battery Explorer Bundle, Dark Grey, CINSBBGA_ACEPRO244 $489.99 $629.99",
+    "name": "Lenovo Legion M600 Wireless Gaming Mouse - Stingray $129.99",
     "category": "hdd",
-    "price_cad": 489.99,
-    "regular_price_cad": 629.99,
-    "sale_price_cad": 489.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/action-cameras/293481/insta360-ace-pro-2-action-camera-single-battery-explorer-bundle-grey-cinsbbgaacepro244.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "Keychron Q1 Ultra 75% Aesthetic Keyboard, Black - English, Regular Profile, Tactile switches (Q1U-M4-CA) Member Price: $219.99 $309.99",
-    "category": "hdd",
-    "price_cad": 219.99,
-    "regular_price_cad": 309.99,
-    "sale_price_cad": 219.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-keyboards/285372/keychron-q1-ultra-75-aesthetic-keyboard-black-q1u-m4-ca.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "Beyerdynamic MMX 150 Wireless Gaming Headset in Black with Sound Personalization and Velour Ear Pads, 50 Hours of Battery Life $199.99 $399.99",
-    "category": "hdd",
-    "price_cad": 199.99,
-    "regular_price_cad": 399.99,
-    "sale_price_cad": 199.99,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/gaming-headsets/288472/beyerdynamic-mmx-150-wireless-gaming-headset-black-1001611.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "ASUS 27\" Monitor 1920 x 1080 FHD IPS 144Hz 1ms AMD FreeSync 1 x HDMI 1.4 1 x VGA 1 x 3.5mm Earphone Jack, VY279HG2 $169.99",
-    "category": "hdd",
-    "price_cad": 169.99,
+    "price_cad": 129.99,
     "regular_price_cad": null,
     "sale_price_cad": null,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/25-29-home-office-monitors/292493/asus-27-1920-x-1080-fhd-ips-144hz-monitor-vy279hg2.html",
+    "url": "https://www.canadacomputers.com/en/gaming-mice/289852/lenovo-legion-m600-wireless-gaming-mouse-stingray-gy51c96033.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "Lenovo Yoga 7 2-in-1 With Pen Windows Laptop 14\" OLED Touchscreen Intel Ultra 7-355 24GB 512GB Windows 11 Home, 83TC004BCC Member Price: $1,799.00 $2,399.00",
+    "name": "TCL K70 XE LTE Cellphone, Stardust Blue, 3+64GB, Octa-core 2.2GHz, 6.6\u201d 90Hz, 2+8MP Camera, 4000mAh, Unlocked $249.99 $274.99",
     "category": "hdd",
-    "price_cad": 1799.0,
-    "regular_price_cad": 2399.0,
-    "sale_price_cad": 1799.0,
+    "price_cad": 249.99,
+    "regular_price_cad": 274.99,
+    "sale_price_cad": 249.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/windows-laptops/290458/lenovo-yoga-7-2-in-1-windows-laptop-14-oled-ultra-7-355-24gb-512gb-83tc004bcc.html",
+    "url": "https://www.canadacomputers.com/en/smartphones/296076/tcl-k70-xe-lte-cellphone-stardust-blue-3-64gb-6-6-t524j.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
-  },
-  {
-    "name": "ASUS NUC 15 Pro Slim Mini PC - Intel Core 5 210H 16GB RAM 512GB SSD Windows 11 Pro $1,299.00 $1,999.00",
-    "category": "hdd",
-    "price_cad": 1299.0,
-    "regular_price_cad": 1999.0,
-    "sale_price_cad": 1299.0,
-    "condition": "new",
-    "retail_baseline": "current_new_selling_price",
-    "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/business-desktops-mini-pcs/279047/asus-nuc-15-pro-slim-intel-core-5-210h-16gb-ram-512gb-ssd-win11p-rnuc15crkc5063c1.html",
-    "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Samsung Odyssey G5 G55H 34\" Gaming Monitor 3440 x 1440 UWQHD VA 180Hz 1ms AMD FreeSync Premium 1 x HDMI 2.1 1 x DisplayPort 1.4 1 x 3.5mm Earphone Jack, LS34HG550ENXZA $319.99 $519.99",
@@ -426,20 +335,111 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/30-45-gaming-monitors/295593/samsung-odyssey-34-3440-x-1440-uwqhd-va-180hz-gaming-monitor-ls34hg550enxza.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
-    "name": "ASUS NUC 14 Pro AI Mini PC - Intel Core Ultra 7 258V 32GB RAM 1TB SSD Windows 11 Home $2,399.00",
+    "name": "Lenovo Legion Pro 5i Gaming Laptop 16\" 240Hz OLED Intel Ultra 9-290HX Plus GeForce RTX 5060 32GB 1TB Windows 11 Home, 83F300AUCC Member Price: $2,599.00 $3,949.00",
     "category": "hdd",
-    "price_cad": 2399.0,
+    "price_cad": 2599.0,
+    "regular_price_cad": 3949.0,
+    "sale_price_cad": 2599.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-laptops/294911/lenovo-legion-pro-5i-16-ultra-9-290hx-plus-geforce-rtx-5060-32gb-1tb-83f300aucc.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "Razer Kraken V4 X - Wired PC Gaming Headset, TriForce 40mm Drivers, Retractable Cardioid Mic, 7.1 Surround Sound, Chroma RGB, for PC - console & phones via USB-C-Black(RZ04-05180100-R3U1) $79.99 $114.99",
+    "category": "hdd",
+    "price_cad": 79.99,
+    "regular_price_cad": 114.99,
+    "sale_price_cad": 79.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-headsets/264716/razer-kraken-v4-x-wired-pc-gaming-headset-nasa-packaging-rz04-05180100-r3u1.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "Insta360 Ace Pro 2 Action Camera Single Battery Explorer Bundle, Dark Grey, CINSBBGA_ACEPRO244 $489.99 $629.99",
+    "category": "hdd",
+    "price_cad": 489.99,
+    "regular_price_cad": 629.99,
+    "sale_price_cad": 489.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/action-cameras/293481/insta360-ace-pro-2-action-camera-single-battery-explorer-bundle-grey-cinsbbgaacepro244.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "ASUS NUC 15 Pro Slim Mini PC - Intel Core 5 210H 16GB RAM 512GB SSD Windows 11 Pro $1,299.00 $1,999.00",
+    "category": "hdd",
+    "price_cad": 1299.0,
+    "regular_price_cad": 1999.0,
+    "sale_price_cad": 1299.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/business-desktops-mini-pcs/279047/asus-nuc-15-pro-slim-intel-core-5-210h-16gb-ram-512gb-ssd-win11p-rnuc15crkc5063c1.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "Keychron Q1 Ultra 75% Aesthetic Keyboard, Black - English, Regular Profile, Tactile switches (Q1U-M4-CA) Member Price: $219.99 $309.99",
+    "category": "hdd",
+    "price_cad": 219.99,
+    "regular_price_cad": 309.99,
+    "sale_price_cad": 219.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-keyboards/285372/keychron-q1-ultra-75-aesthetic-keyboard-black-q1u-m4-ca.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "ASUS 27\" Monitor 1920 x 1080 FHD IPS 144Hz 1ms AMD FreeSync 1 x HDMI 1.4 1 x VGA 1 x 3.5mm Earphone Jack, VY279HG2 $169.99",
+    "category": "hdd",
+    "price_cad": 169.99,
     "regular_price_cad": null,
     "sale_price_cad": null,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
-    "url": "https://www.canadacomputers.com/en/consumer-desktops-mini-pcs/295488/asus-nuc-14-pro-intel-core-ultra-7-258v-32gb-ram-1tb-ssd-win11h-rnuc14lnku7099hu.html",
+    "url": "https://www.canadacomputers.com/en/25-29-home-office-monitors/292493/asus-27-1920-x-1080-fhd-ips-144hz-monitor-vy279hg2.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "Lenovo Legion 5a Gaming Laptop 15.3\" AMD Ryzen 7 253 GeForce RTX 5060 16GB 1TB Windows 11 Home Member Price: $1,999.00 $2,799.00",
+    "category": "hdd",
+    "price_cad": 1999.0,
+    "regular_price_cad": 2799.0,
+    "sale_price_cad": 1999.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-laptops/294912/lenovo-legion-5a-15-3-oled-amd-ryzen-7-253-geforce-rtx-5060-16gb-1tb-83q700b8cc.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "HyperX Cloud Jet \u2013 Dual Wireless Gaming Headset, 2.4GHz dongle, Bluetooth 5.2, PC, PS5, Mobile, USB-A \u2013 Blue, AM7A0AA $69.99 $99.99",
+    "category": "hdd",
+    "price_cad": 69.99,
+    "regular_price_cad": 99.99,
+    "sale_price_cad": 69.99,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-headsets/280063/hyperx-cloud-jet-wireless-gaming-headset-light-blue-am7a0aa.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Asus ROG Strix XG34WCDMS 34\" Gaming Monitor 3440 x 1440 UWQHD QD-OLED 280Hz 0.03ms Nvidia G-Sync Compatible AMD FreeSync Premium Pro 2 x HDMI 2.1 1 x DisplayPort 1.4 3 x USB-A 3.2 1 x USB-C 1 x 3.5mm Earphone Jack, XG34WCDMS $929.99 $1,299.99",
@@ -452,7 +452,20 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/30-45-gaming-monitors/295552/asus-rog-strix-34-3440-x-1440-uwqhd-qd-oled-280hz-gaming-monitor-xg34wcdms.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
+  },
+  {
+    "name": "ASUS TUF GAMING A18 Gaming Laptop 18\" AMD Ryzen 7 260 GeForce RTX 5060 32GB 1TB Windows 11 Home, FA808UM-RS76-CA Member Price: $1,999.00 $2,899.00",
+    "category": "hdd",
+    "price_cad": 1999.0,
+    "regular_price_cad": 2899.0,
+    "sale_price_cad": 1999.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-laptops/294085/asus-tuf-gaming-a18-18-amd-ryzen-7-260-geforce-rtx-5060-32gb-1tb-fa808um-rs76-ca.html",
+    "seller": "Canada Computers",
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "ViewSonic 23.8\" Gaming Monitor 1920 x 1080 FHD IPS 200Hz 1ms AMD FreeSync Premium 2 x HDMI 2.1 1 x DisplayPort 1.4 1 x 3.5mm Earphone Jack, VX2429 $129.99 $159.99",
@@ -465,150 +478,150 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/24-under-gaming-monitors/292982/viewsonic-23-8-1920-x-1080-fhd-ips-200hz-gaming-monitor-vx2429.html",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Laptops, Tablet",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/91/laptops-tablet",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Desktops",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/931/desktop-computers",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Keyboards & Mice",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/972/keyboards-mice",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Graphics Cards",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/914/graphics-cards",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "PC Headsets",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/1295/pc-headsets",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Motherboards",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/53/motherboards",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Monitors",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/988/monitors",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Video Gaming & Accessories",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/874/video-gaming-accessories",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Wi-Fi & Networking",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/1034/wi-fi-and-networking",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Memory",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/1009/memory",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Computer Cases",
     "category": "hdd",
-    "price_cad": 599.99,
-    "regular_price_cad": null,
-    "sale_price_cad": null,
+    "price_cad": 349.99,
+    "regular_price_cad": 449.99,
+    "sale_price_cad": 349.99,
     "condition": "new",
     "retail_baseline": "current_new_selling_price",
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/860/computer-cases-accessories",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:35Z"
+    "observed_at": "2026-12-22T16:09:56Z"
   },
   {
     "name": "Exclusions apply",
@@ -621,7 +634,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:37Z"
+    "observed_at": "2026-12-22T16:09:58Z"
   },
   {
     "name": "Exclusions apply",
@@ -634,7 +647,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:39Z"
+    "observed_at": "2026-12-22T16:10:00Z"
   },
   {
     "name": "Exclusions apply",
@@ -647,7 +660,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:41Z"
+    "observed_at": "2026-12-22T16:10:02Z"
   },
   {
     "name": "Exclusions apply",
@@ -660,6 +673,6 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2026-12-21T18:13:42Z"
+    "observed_at": "2026-12-22T16:10:04Z"
   }
 ]
