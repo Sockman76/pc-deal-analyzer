@@ -10,7 +10,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:24Z"
+    "observed_at": "2027-01-02T15:51:23Z"
   },
   {
     "name": "Exclusions apply",
@@ -23,7 +23,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:26Z"
+    "observed_at": "2027-01-02T15:51:25Z"
   },
   {
     "name": "Exclusions apply",
@@ -36,7 +36,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:28Z"
+    "observed_at": "2027-01-02T15:51:27Z"
   },
   {
     "name": "Exclusions apply",
@@ -49,7 +49,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:31Z"
+    "observed_at": "2027-01-02T15:51:30Z"
   },
   {
     "name": "Exclusions apply",
@@ -62,7 +62,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:32Z"
+    "observed_at": "2027-01-02T15:51:32Z"
   },
   {
     "name": "Exclusions apply",
@@ -75,7 +75,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Lenovo ThinkPad E16 Business Laptop 16\" AMD Ryzen 7 250 16GB 512GB Windows 11 Pro, 21ST0004US Member Price: $1,499.00 $2,099.00",
@@ -88,7 +88,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/business-laptops/289822/lenovo-thinkpad-e16-16-amd-ryzen-7-250-16gb-512gb-windows-11-pro-21st0004us.html",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "GIGABYTE B850 EAGLE WIFI6E AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 3x M.2, PCIe 5.0, USB-C, WIFI6E, 1GbE LAN, EZ-Latch, 5-Year Warranty $259.99",
@@ -101,7 +101,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/amd-motherboards/267132/gigabyte-b850-eagle-wifi6e-amd-am5-lga-1718-motherboard-atx-ddr5-b850-eagle-wifi6e.html",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Corsair Void V2 Wireless Gaming Headset with Bluetooth for PC, PS5, PS4, Switch, Mobile \u2013 Dolby Atmos, 70 Hr Battery, Dual Wireless, Lightweight, Fast Charging \u2013 White, CA-9011380-WW $169.99",
@@ -114,7 +114,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/gaming-headsets/271677/corsair-void-v2-wireless-gaming-headset-with-bluetooth-for-pc-white-ca-9011380-ww.html",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Creative Sound Blaster GS5 Versatile RGB Gaming Soundbar, 51MF8470AA000 $99.99 $109.99",
@@ -127,7 +127,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/mini-systems-sound-bars/268419/creative-sound-blaster-gs5-versatile-rgb-gaming-soundbar-51mf8470aa000.html",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "PIONEER DJ DDJ-FLX4 2-Channel DJ Controller for Multiple DJ Applications, Black $449.00",
@@ -140,7 +140,20 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/dj-controllers/246739/pioneer-dj-ddj-flx4-2-channel-dj-controller-black-ddj-flx4.html",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
+  },
+  {
+    "name": "Lenovo IdeaPad Slim 3i Windows Laptop 15.3\" Touchscreen Intel Ultra 7-355 16GB 512GB Windows 11 Home, 83UR006LCC Member Price: $1,099.00 $1,799.00",
+    "category": "hdd",
+    "price_cad": 1099.0,
+    "regular_price_cad": 1799.0,
+    "sale_price_cad": 1099.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/windows-laptops/290460/lenovo-ideapad-slim-3i-15-3-touchscreen-intel-ultra-7-355-16gb-512gb-83ur006lcc.html",
+    "seller": "Canada Computers",
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "SteelSeries Arctis Nova 5 Wireless Multi-System Gaming Headset for PC/PlayStation/Switch - Black $149.99 $199.99",
@@ -153,7 +166,46 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/gaming-headsets/256363/steelseries-arctis-nova-5-wireless-gaming-headset-61675.html",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
+  },
+  {
+    "name": "ASUS Zenbook S14 Windows Laptop 14\" OLED Touchscreen Intel Ultra 7-355 32GB 1TB Windows 11 Home, UX5406AA-RS71T-CA Member Price: $2,399.00 $3,299.00",
+    "category": "hdd",
+    "price_cad": 2399.0,
+    "regular_price_cad": 3299.0,
+    "sale_price_cad": 2399.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/windows-laptops/292247/asus-zenbook-s14-14-oled-intel-ultra-7-355-32-go-1-to-windows-11-home-ux5406aa-rs71t-ca.html",
+    "seller": "Canada Computers",
+    "observed_at": "2027-01-02T15:51:34Z"
+  },
+  {
+    "name": "MSI Crosshair 18 HX AI Gaming Laptop 18\" Intel Ultra 9 275HX GeForce RTX 5070 12GB GDDR7 32GB 1TB Windows 11 Home, Crosshair 18 HX AI A2XWGXKG-095CA Member Price: $2,899.00 $3,549.00",
+    "category": "hdd",
+    "price_cad": 2899.0,
+    "regular_price_cad": 3549.0,
+    "sale_price_cad": 2899.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-laptops/292497/msi-crosshair-18-hx-ai-18-ultra-9-275hx-rtx-5070-12gb-32gb-1tb-win11h-crosshair-18-hx-ai-a2xwgxkg-095ca.html",
+    "seller": "Canada Computers",
+    "observed_at": "2027-01-02T15:51:34Z"
+  },
+  {
+    "name": "MSI Stealth A16 AI+ Gaming Laptop 16\" 240Hz AMD Ryzen AI 9 365 GeForce RTX 5070 Ti 32GB 1TB Windows 11 Home, Stealth A16 AI+ A3HWHG-238CA Member Price: $2,999.00 $3,699.00",
+    "category": "hdd",
+    "price_cad": 2999.0,
+    "regular_price_cad": 3699.0,
+    "sale_price_cad": 2999.0,
+    "condition": "new",
+    "retail_baseline": "current_new_selling_price",
+    "in_stock": true,
+    "url": "https://www.canadacomputers.com/en/gaming-laptops/296883/msi-stealth-a16-16-amd-ryzen-ai-9-365-geforce-rtx-5070-ti-32gb-1tb-stealth-a16-ai-a3hwhg-238ca.html",
+    "seller": "Canada Computers",
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Laptops, Tablet",
@@ -166,7 +218,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/91/laptops-tablet",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Desktops",
@@ -179,7 +231,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/931/desktop-computers",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Keyboards & Mice",
@@ -192,7 +244,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/972/keyboards-mice",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Graphics Cards",
@@ -205,7 +257,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/914/graphics-cards",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "PC Headsets",
@@ -218,7 +270,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/1295/pc-headsets",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Motherboards",
@@ -231,7 +283,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/53/motherboards",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Monitors",
@@ -244,7 +296,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/988/monitors",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Video Gaming & Accessories",
@@ -257,7 +309,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/874/video-gaming-accessories",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Wi-Fi & Networking",
@@ -270,7 +322,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/1034/wi-fi-and-networking",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Memory",
@@ -283,7 +335,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/1009/memory",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Computer Cases",
@@ -296,7 +348,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/860/computer-cases-accessories",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:34Z"
+    "observed_at": "2027-01-02T15:51:34Z"
   },
   {
     "name": "Exclusions apply",
@@ -309,7 +361,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:37Z"
+    "observed_at": "2027-01-02T15:51:36Z"
   },
   {
     "name": "Exclusions apply",
@@ -322,7 +374,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:39Z"
+    "observed_at": "2027-01-02T15:51:38Z"
   },
   {
     "name": "Exclusions apply",
@@ -335,7 +387,7 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:41Z"
+    "observed_at": "2027-01-02T15:51:40Z"
   },
   {
     "name": "Exclusions apply",
@@ -348,6 +400,6 @@
     "in_stock": true,
     "url": "https://www.canadacomputers.com/en/content/8/online-shopping-faq",
     "seller": "Canada Computers",
-    "observed_at": "2027-01-01T16:55:43Z"
+    "observed_at": "2027-01-02T15:51:42Z"
   }
 ]
